@@ -1,0 +1,52 @@
+{
+  "_": "Saytda faqat shu ro'yxatda tekshirilgan mahsulotlar chiqadi. Nom, narx, o'lcham, rang va qoldiq doim jonli do'kondan keladi; bu yerda ID, bo'lim, ishlab chiqarilgan davlat va suratlar turadi: cut - do'kondagi asl suratdan qirqim, studio - o'sha suratdan tayyorlangan tokcha ko'rinishi.",
+  "approved": {
+    "zn-9988": {
+      "group": "futbolka",
+      "country": {"uz": "Turkiya", "ru": "Турция"},
+      "spin": {"base": "/spin/zn-9988-2", "count": 36, "w": 706, "h": 836, "at": [-0.0058, -0.0125, 1.0322, 1.0424]},
+      "images": [
+        {"upload": "zn-2eec23f3438ba6d56ef2b1e3ae891c94.jpg", "cut": "/products/zn-9988-foto-1.webp", "w": 1200, "h": 1012, "studio": {"src": "/products/zn-9988-studio-2.webp", "w": 1279, "h": 1500}},
+        {"upload": "zn-7df8fd56c8ddc11ec60b73f7a0ce1f33.jpg", "cut": "/products/zn-7df8fd56c8ddc11ec60b73f7a0ce1f33.webp", "w": 1245, "h": 1193, "otherColour": true, "studio": {"src": "/products/zn-9988-b-studio-2.webp", "w": 1265, "h": 1500}},
+        {"upload": "zn-88f56a6c7d6c821547f3a6b6088f024c.jpg", "cut": "/products/zn-88f56a6c7d6c821547f3a6b6088f024c.webp", "w": 1202, "h": 1250, "otherColour": true, "studio": {"src": "/products/zn-9988-c-studio-2.webp", "w": 1173, "h": 1500}}
+      ]
+    },
+    "zn-83": {
+      "group": "jinsi",
+      "spin": {"base": "/spin/zn-83", "count": 36, "w": 410, "h": 1008, "at": [-0.0159, -0.0104, 1.0847, 1.0435]},
+      "images": [
+        {"upload": "zn-4862000f8a27315db5b8d077340c48af.jpg", "cut": "/products/zn-83-foto-1.webp", "w": 630, "h": 1088, "studio": {"src": "/products/zn-83-studio.webp", "w": 580, "h": 1500}}
+      ]
+    },
+    "zn-2253": {
+      "group": "shim",
+      "country": {"uz": "Turkiya", "ru": "Турция"},
+      "spin": {"base": "/spin/zn-2253", "count": 36, "w": 384, "h": 984, "at": [-0.0219, -0.0212, 1.0492, 1.0435]},
+      "images": [
+        {"upload": "zn-37e95d3d80879d3d11f46b0071fea811.jpg", "cut": "/products/zn-2253-foto-1.webp", "w": 312, "h": 436, "studio": {"src": "/products/zn-2253-studio-2.webp", "w": 603, "h": 1500}}
+      ]
+    },
+    "zn-2242": {
+      "group": "shim",
+      "country": {"uz": "Turkiya", "ru": "Турция"},
+      "spin": {"base": "/spin/zn-2242", "count": 36, "w": 388, "h": 1014, "at": [-0.0106, -0.0041, 1.0265, 1.0347]},
+      "images": [
+        {"upload": "zn-ed042e729a6f5c2b68e6158c16c26a1b.jpg", "cut": "/products/zn-2242-foto-1.webp", "w": 316, "h": 376, "studio": {"src": "/products/zn-2242-studio-2.webp", "w": 580, "h": 1500}}
+      ]
+    }
+  },
+  "rejected": {
+    "zn-22": "Yorlig'ida Versace Collection yozilgan",
+    "zn-26": "Yorlig'i va ko'kragida Stefano Ricci belgisi",
+    "zn-55": "Ko'kragida Louis Vuitton emblemalari"
+  },
+  "brands": [
+    "Adidas", "Alexander McQueen", "Amiri", "Armani", "EA7", "Balenciaga", "Bally", "Balmain", "Berluti", "Bottega", "Boss", "Brioni",
+    "Brunello", "Cucinelli", "Burberry", "Calvin Klein", "Canali", "Cartier", "Casablanca", "Celine", "Chanel", "Chrome Hearts", "Converse", "Corneliani",
+    "Dior", "Dolce", "Gabbana", "Dsquared", "Fendi", "Ferragamo", "Ferrari", "Givenchy", "Golden Goose", "Goyard", "Gucci", "Hermes",
+    "Hermès", "Hugo", "Jacob Cohen", "Jordan", "Kenzo", "Kiton", "Lacoste", "Loewe", "Loro Piana", "Louboutin", "Louis Vuitton", "Maison Margiela",
+    "Michael Kors", "Moncler", "Montblanc", "New Balance", "Nike", "Off-White", "Palm Angels", "Philipp Plein", "Polo Ralph", "Ralph Lauren", "Prada", "Puma",
+    "Reebok", "Rolex", "Saint Laurent", "Salomon", "Santoni", "Stefano Ricci", "Stone Island", "Supreme", "The North Face", "Timberland", "Tod's", "Tom Ford",
+    "Tommy Hilfiger", "Trussardi", "Under Armour", "Valentino", "Vans", "Versace", "YSL", "Yeezy", "Zegna", "Zilli"
+  ]
+}

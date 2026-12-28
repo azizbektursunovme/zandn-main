@@ -1,0 +1,91 @@
+/* How far a hand has pulled things aside. Registered, so that it can spring back. */
+@property --drag { syntax: "<length>"; inherits: true; initial-value: 0px; }
+
+/*
+  The design system in one place: every colour, size, corner and movement of the shop.
+  A style sheet below never writes such a value itself, it takes one from here. All of them can be seen on /dizayn.
+*/
+:root {
+  color-scheme: dark;
+
+  /* Text */
+  --text: #f7f0ea;
+  --mute: #e0d5cf;
+  --faint: #c3b6b0;
+  --warn: #ffb59b;
+
+  /* The wall and what lies on it, from dark to light */
+  --ground: #261e20;
+  --panel: #2c2324;
+  --seal: #3a2e2f;
+  --well: rgb(18 11 12 / .42);
+  --veil: rgb(18 11 12 / .55);
+  --sheet: rgb(36 27 28 / .92);
+  --bar: rgb(30 22 23 / .96);
+  --shade: rgb(17 9 11 / .5);
+  --line: rgb(247 240 234 / .24);
+  --line-strong: rgb(247 240 234 / .5);
+  --wash: rgb(255 255 255 / .12);
+  --track: rgb(255 255 255 / .18);
+
+  /* The light part: buttons, paper */
+  --pill: #f2e8e0;
+  --pill-ink: #281e1f;
+  --paper: linear-gradient(#fff6ea, #ecdcc6);
+  --ink: #33272a;
+
+  /* The lamp. Everything that glows is one of these. */
+  --lamp: #d9500f;
+  --lamp-on: #ff8a3c;
+  --lamp-edge: #ffb070;
+  --amber: #ffbd80;
+  --beam: linear-gradient(rgb(247 104 26 / .96), rgb(194 48 15 / .74) 34%, rgb(90 14 18 / 0));
+  --beam-deep: linear-gradient(rgb(247 104 26 / .96), rgb(184 45 14 / .92) 22%, rgb(122 20 18 / .42) 74%, rgb(90 14 18 / 0));
+  --halo: rgb(238 92 22 / .9);
+  --spot-light: #ffb676;
+  --spot-dark: rgb(236 92 24 / .62);
+  --under-l: 0 20px 28px -12px var(--halo);
+  --under-s: 0 12px 18px -9px var(--halo);
+  --ring: 0 0 16px 4px var(--halo);
+
+  /* The hour, 0-24: set on <html> by lib/light.ts. From half past five it gets dark, at ten it is night; at seven it is day again.
+     `--idle` is the light of a shelf nobody touches: the lamps come on when the sun goes down. */
+  --h: 13;
+  --night: clamp(0, (max(var(--h) - 13, 13 - var(--h)) - 4.5) / 4, 1);
+  --low: clamp(0, 1 - max(var(--h) - 17.2, 17.2 - var(--h)) / 2.2, 1);
+  --idle: calc(var(--night) * .46);
+
+  /* Letters. Names of things and titles stand closer than running text. */
+  --t-1: 12px;
+  --t-2: 13px;
+  --t-3: 14.5px;
+  --t-4: 16px;
+  --t-5: 18px;
+  --t-6: 22px;
+  --t-7: 28px;
+  --t-scene: clamp(28px, 3.1vw, 56px);
+  --t-title: clamp(34px, 4.3vw, 72px);
+  --t-number: clamp(64px, 6.6vw, 112px);
+  --tight: -.025em;
+
+  /* Room */
+  --side: clamp(18px, 4.6vw, 104px);
+  --pad: clamp(56px, 7vw, 104px);
+  --cols: clamp(32px, 6vw, 110px);
+
+  /* Corners */
+  --r-s: 10px;
+  --r-m: 14px;
+  --r-l: 20px;
+  --r-full: 99px;
+
+  /* Movement: a press, a change of state, a thing on its way. `drop` lands with a small bounce, `spring` with a larger one. */
+  --d-1: .16s;
+  --d-2: .26s;
+  --d-3: .45s;
+  --d-camera: .46s;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  --camera: cubic-bezier(.5, 0, .1, 1);
+  --drop: cubic-bezier(.3, 1.3, .5, 1);
+  --spring: cubic-bezier(.3, 1.6, .5, 1);
+}
